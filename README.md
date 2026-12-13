@@ -33,6 +33,7 @@ Snapshot: December 13, 2026. See the [homepage](https://trackingzoo.com) for cur
 - [Use cases](#use-cases)
 - [Citation and licensing](#citation-and-licensing)
 - [Contributing](#contributing)
+- [Explore TrackingZoo](#explore-trackingzoo)
 
 ## Statistical topics
 
@@ -40,25 +41,25 @@ Explore the [complete topic catalogue](https://trackingzoo.com/topics) or use th
 
 | Topic | Indicators | Examples |
 | --- | ---: | --- |
-| Poverty | 10 | Extreme poverty, national poverty, poverty gaps |
+| [Poverty](https://trackingzoo.com/topics/poverty) | 10 | Extreme poverty, national poverty, poverty gaps |
 | [Hunger and nutrition](https://trackingzoo.com/topics/hunger) | 36 | Undernourishment, food insecurity, child nutrition, healthy diet costs |
-| Purchasing power | 10 | PPP, exchange rates, real household consumption |
-| Cost of living | 65 | Food, housing, transport, education and healthcare prices |
-| Employment and wages | 132 | Unemployment, labour participation, productivity, employment by sector |
-| Housing | 5 | Homelessness, housing affordability, informal settlements |
-| Wealth and inequality | 14 | Gini coefficient, income distribution, household income |
-| Health | 147 | Life expectancy, mortality, vaccination, healthcare access, diseases |
-| Education | 155 | Literacy, enrolment, attainment, learning poverty, education spending |
-| Population | 104 | Fertility, migration, age structure, refugees, urbanization |
-| Crime and safety | 19 | Homicide, road safety, trafficking and violence indicators |
-| Economy | 395 | GDP, inflation, trade, savings, investment, sector output |
-| Government and taxes | 134 | Public debt, tax revenues, expenditure and governance |
-| Energy | 27 | Electricity, renewables, fossil fuels, energy access and intensity |
-| Climate and environment | 76 | Emissions, air quality, forests, protected land and water resources |
-| Agriculture | 32 | Crop yields, agricultural land, food production and trade |
-| Infrastructure | 26 | Drinking water, sanitation, railways and transport |
-| Technology | 22 | Internet access and digital development |
-| Human development | 5 | Human development indicators |
+| [Purchasing power](https://trackingzoo.com/topics/affordability) | 10 | PPP, exchange rates, real household consumption |
+| [Cost of living](https://trackingzoo.com/topics/cost-of-living) | 65 | Food, housing, transport, education and healthcare prices |
+| [Employment and wages](https://trackingzoo.com/topics/employment) | 132 | Unemployment, labour participation, productivity, employment by sector |
+| [Housing](https://trackingzoo.com/topics/housing) | 5 | Homelessness, housing affordability, informal settlements |
+| [Wealth and inequality](https://trackingzoo.com/topics/inequality) | 14 | Gini coefficient, income distribution, household income |
+| [Health](https://trackingzoo.com/topics/health) | 147 | Life expectancy, mortality, vaccination, healthcare access, diseases |
+| [Education](https://trackingzoo.com/topics/education) | 155 | Literacy, enrolment, attainment, learning poverty, education spending |
+| [Population](https://trackingzoo.com/topics/population) | 104 | Fertility, migration, age structure, refugees, urbanization |
+| [Crime and safety](https://trackingzoo.com/topics/safety) | 19 | Homicide, road safety, trafficking and violence indicators |
+| [Economy](https://trackingzoo.com/topics/economy) | 395 | GDP, inflation, trade, savings, investment, sector output |
+| [Government and taxes](https://trackingzoo.com/topics/government) | 134 | Public debt, tax revenues, expenditure and governance |
+| [Energy](https://trackingzoo.com/topics/energy) | 27 | Electricity, renewables, fossil fuels, energy access and intensity |
+| [Climate and environment](https://trackingzoo.com/topics/environment) | 76 | Emissions, air quality, forests, protected land and water resources |
+| [Agriculture](https://trackingzoo.com/topics/agriculture) | 32 | Crop yields, agricultural land, food production and trade |
+| [Infrastructure](https://trackingzoo.com/topics/infrastructure) | 26 | Drinking water, sanitation, railways and transport |
+| [Technology](https://trackingzoo.com/topics/technology) | 22 | Internet access and digital development |
+| [Human development](https://trackingzoo.com/topics/human-development) | 5 | Human development indicators |
 
 Counts are the site's December 13 snapshot, not promises of fixed coverage. Indicators differ in geographic and temporal availability.
 
@@ -209,3 +210,64 @@ Suggestions are welcome for additional indicators, official public datasets, cor
 This repository is intended as a public data-resource directory and API reference, not a release of the private TrackingZoo application source code.
 
 **Explore the world in numbers at [trackingzoo.com](https://trackingzoo.com).**
+
+## Explore TrackingZoo
+
+### Statistical topics
+
+- [Poverty](https://trackingzoo.com/topics/poverty)
+- [Hunger and nutrition](https://trackingzoo.com/topics/hunger)
+- [Purchasing power](https://trackingzoo.com/topics/affordability)
+- [Cost of living](https://trackingzoo.com/topics/cost-of-living)
+- [Employment and wages](https://trackingzoo.com/topics/employment)
+- [Housing](https://trackingzoo.com/topics/housing)
+- [Wealth and inequality](https://trackingzoo.com/topics/inequality)
+- [Health](https://trackingzoo.com/topics/health)
+- [Education](https://trackingzoo.com/topics/education)
+- [Population](https://trackingzoo.com/topics/population)
+- [Crime and safety](https://trackingzoo.com/topics/safety)
+- [Economy](https://trackingzoo.com/topics/economy)
+- [Government and taxes](https://trackingzoo.com/topics/government)
+- [Energy](https://trackingzoo.com/topics/energy)
+- [Climate and environment](https://trackingzoo.com/topics/environment)
+- [Agriculture](https://trackingzoo.com/topics/agriculture)
+- [Infrastructure](https://trackingzoo.com/topics/infrastructure)
+- [Technology](https://trackingzoo.com/topics/technology)
+- [Human development](https://trackingzoo.com/topics/human-development)
+
+### Directories and global data
+
+- [Homepage](https://trackingzoo.com/)
+- [All topics](https://trackingzoo.com/topics)
+- [Country profiles](https://trackingzoo.com/countries)
+- [World cities](https://trackingzoo.com/cities)
+- [Regions](https://trackingzoo.com/regions)
+- [Statistics directory](https://trackingzoo.com/indicators)
+- [Country rankings](https://trackingzoo.com/rankings)
+- [World atlas](https://trackingzoo.com/atlas)
+- [Disease atlas](https://trackingzoo.com/diseases)
+- [War and peace](https://trackingzoo.com/war-and-peace)
+- [Ebola outbreaks](https://trackingzoo.com/ebola)
+
+### Interactive tools
+
+- [Country comparisons](https://trackingzoo.com/compare)
+- [Calculators](https://trackingzoo.com/calculators)
+- [Correlation explorer](https://trackingzoo.com/correlation)
+- [Infographics](https://trackingzoo.com/infographics)
+- [Composite indices](https://trackingzoo.com/indices)
+- [Affordability explorer](https://trackingzoo.com/affordability)
+- [Live world clocks](https://trackingzoo.com/clocks)
+- [Labour productivity infographic](https://trackingzoo.com/infographics/labour-productivity)
+
+### Research, education and developer resources
+
+- [Data explorer](https://trackingzoo.com/explorer)
+- [Dataset downloads](https://trackingzoo.com/downloads)
+- [API documentation](https://trackingzoo.com/api)
+- [Data sources](https://trackingzoo.com/sources)
+- [Methodology](https://trackingzoo.com/methodology)
+- [How to cite](https://trackingzoo.com/cite)
+- [For kids](https://trackingzoo.com/kids)
+- [World quiz](https://trackingzoo.com/quiz)
+- [About TrackingZoo](https://trackingzoo.com/about)
